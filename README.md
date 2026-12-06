@@ -4,9 +4,11 @@ TerziPano, küçük bir terzi dükkânının günlük işlerini tek ekrandan yö
 
 > Bu proje, **Yapay Zeka Mesleki Gelişim Programı – Yapay Zeka Destekli Web Geliştirme** final projesi olarak hazırlanmıştır.
 
-🔗 **Canlı demo:** _(yayın linki buraya)_
+🔗 **Canlı demo:** https://terzipano.netlify.app
 
-![TerziPano ekran görüntüsü](./screenshots/dashboard.png)
+![Gösterge paneli](./screenshots/dashboard.jpg)
+
+![Sipariş panosu](./screenshots/pano.jpg)
 
 ## Özellikler
 
@@ -50,7 +52,7 @@ Kalan ödeme `totalPrice - deposit` olarak hesaplanır ve ayrıca saklanmaz.
 ## Kurulum
 
 ```bash
-git clone https://github.com/<kullanici-adi>/terzipano.git
+git clone https://github.com/ayyaren/terzipano.git
 cd terzipano
 npm install
 npm run dev      # http://localhost:5173
@@ -78,10 +80,12 @@ Geliştirme sürecinde **Claude** (Anthropic) kullanıldı. Hangi aşamada nası
    - Örnek istem: _"Terzi sipariş panosu fikrini biraz daha genişletelim; ekranları ve veri modelini çıkar."_
 3. **Teknoloji seçimi:** React + Vite + Tailwind önerildi. Statik hostingde sorun çıkmaması için `HashRouter`, bağımlılığı azaltmak için sürükle-bırakta yerleşik HTML5 API tercih edildi.
 4. **Bileşen üretimi:** Sayfa ve bileşenlerin ilk sürümleri Claude ile yazıldı; ardından tarayıcıda (StackBlitz) çalıştırılıp test edildi.
-5. **Hata ayıklama:** Tarayıcı konsolundaki hatalar ve ekran görüntüleri üzerinden sorunlar tespit edilip düzeltildi.
-6. **Dokümantasyon:** Bu README'nin taslağı Claude ile hazırlandı ve düzenlendi.
+   - Örnek istem: _"Chrome'daki Claude uzantısını kullanarak yapmaya başla, ekstraları da yap."_
+5. **Hata ayıklama:** Uygulama StackBlitz'te çalıştırılıp ekran ekran denendi. Bu sırada bulunan sorunlar düzeltildi: örnek veride "bu ayki ciro"nun 0 görünmesi, grafik ekseninde "B ₺" gibi anlaşılmaz etiketler, sayfa değişince ekranın yukarı kaymaması ve koyu temada silme butonlarının kırmızı görünmemesi.
+6. **Yayına alma:** Kod GitHub'a yüklendi, Netlify GitHub deposuna bağlandı; `main` dalına yapılan her yükleme siteyi otomatik günceller.
+7. **Dokümantasyon:** Bu README'nin taslağı Claude ile hazırlandı ve düzenlendi.
 
-**Değerlendirme ve doğrulama:** Üretilen kod doğrudan kabul edilmedi. Her ekran elle denendi (sipariş ekleme, aşama değiştirme, ölçü ekleme, yedek alma/geri yükleme, koyu tema). Tarayıcının `confirm()` penceresi yerine iki adımlı onay butonu ve kaporanın toplam tutarı aşamaması gibi kontroller bu deneme sırasında eklendi.
+**Değerlendirme ve doğrulama:** Üretilen kod doğrudan kabul edilmedi. Her ekran elle denendi (sipariş ekleme, aşama değiştirme, ölçü ekleme, yedek alma/geri yükleme, koyu tema). Kullanıcı hatalarına karşı kontroller de eklendi: tarayıcının `confirm()` penceresi yerine iki adımlı onay butonu, kaporanın toplam tutarı aşamaması ve müşteri seçilmeden sipariş kaydedilememesi.
 
 ## Lisans
 
