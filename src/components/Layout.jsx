@@ -1,5 +1,5 @@
-import { NavLink, Outlet, Link } from 'react-router-dom'
-import { useState } from 'react'
+import { NavLink, Outlet, Link, useLocation } from 'react-router-dom'
+import { useEffect, useState } from 'react'
 import { useStore } from '../lib/store.jsx'
 
 const NAV = [
@@ -13,6 +13,8 @@ const NAV = [
 export default function Layout() {
   const { settings, updateSettings } = useStore()
   const [open, setOpen] = useState(false)
+  const { pathname } = useLocation()
+  useEffect(() => { window.scrollTo(0, 0) }, [pathname])
 
   const nav = (
     <nav className="flex flex-col gap-1">

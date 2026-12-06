@@ -57,7 +57,7 @@ export function Modal({ open, onClose, title, children, wide }) {
 }
 
 /** Tarayıcı confirm() penceresi yerine iki adımlı onay butonu */
-export function ConfirmButton({ onConfirm, children, confirmText = 'Emin misin?', className = 'btn-ghost text-red-600' }) {
+export function ConfirmButton({ onConfirm, children, confirmText = 'Emin misin?', className = 'btn-danger-ghost' }) {
   const [armed, setArmed] = useState(false)
   useEffect(() => {
     if (!armed) return
