@@ -67,7 +67,7 @@ export default function Services() {
                     <td className="hidden px-4 py-3 text-stone-500 sm:table-cell">{usage(s.id)} sipariş</td>
                     <td className="whitespace-nowrap px-4 py-3 text-right">
                       <button className="btn-ghost py-1" onClick={() => { setEditing(s.id); setEf(s) }}>Düzenle</button>
-                      <ConfirmButton className="btn-ghost py-1 text-red-600" confirmText="Silinsin mi?" onConfirm={() => deleteService(s.id)}>Sil</ConfirmButton>
+                      <ConfirmButton className="btn-danger-ghost py-1" confirmText="Silinsin mi?" onConfirm={() => deleteService(s.id)}>Sil</ConfirmButton>
                     </td>
                   </tr>
                 ),

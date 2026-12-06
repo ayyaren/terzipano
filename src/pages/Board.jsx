@@ -67,7 +67,7 @@ export default function Board() {
                 if (id) moveOrder(id, col.key)
                 setOver(null)
               }}
-              className={`flex w-72 shrink-0 flex-col rounded-2xl p-2 transition ${over === col.key ? 'bg-brand-100 dark:bg-brand-900/30' : 'bg-stone-200/60 dark:bg-stone-800/60'}`}
+              className={`flex w-64 shrink-0 flex-col xl:w-auto xl:min-w-[200px] xl:flex-1 rounded-2xl p-2 transition ${over === col.key ? 'bg-brand-100 dark:bg-brand-900/30' : 'bg-stone-200/60 dark:bg-stone-800/60'}`}
             >
               <div className={`mb-2 flex items-center justify-between border-b-2 px-2 pb-2 ${col.head}`}>
                 <span className="flex items-center gap-2 text-sm font-semibold">

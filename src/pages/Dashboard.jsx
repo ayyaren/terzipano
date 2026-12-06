@@ -110,7 +110,7 @@ export default function Dashboard() {
             <BarChart data={chart} margin={{ left: 10 }}>
               <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#a8a29e55" />
               <XAxis dataKey="ay" tick={{ fill: '#a8a29e', fontSize: 12 }} axisLine={false} tickLine={false} />
-              <YAxis tick={{ fill: '#a8a29e', fontSize: 12 }} axisLine={false} tickLine={false} tickFormatter={(v) => `${v / 1000}B ₺`} />
+              <YAxis tick={{ fill: '#a8a29e', fontSize: 12 }} axisLine={false} tickLine={false} tickFormatter={(v) => (v >= 1000 ? `${(v / 1000).toLocaleString('tr-TR')} bin ₺` : `${v} ₺`)} width={80} />
               <Tooltip formatter={(v) => [formatMoney(v), 'Ciro']} cursor={{ fill: '#da635222' }} />
               <Bar dataKey="ciro" fill="#da6352" radius={[6, 6, 0, 0]} />
             </BarChart>

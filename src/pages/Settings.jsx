@@ -75,7 +75,7 @@ export default function Settings() {
             <ConfirmButton className="btn-secondary" confirmText="Mevcut veri silinip örnekler yüklensin mi?" onConfirm={() => { loadDemo(); setMsg({ ok: true, text: 'Örnek veriler yüklendi.' }) }}>
               Örnek verileri yükle
             </ConfirmButton>
-            <ConfirmButton className="btn-ghost text-red-600" confirmText="Tüm veriler silinsin mi?" onConfirm={() => { clearAll(); setMsg({ ok: true, text: 'Tüm veriler silindi.' }) }}>
+            <ConfirmButton className="btn-danger-ghost" confirmText="Tüm veriler silinsin mi?" onConfirm={() => { clearAll(); setMsg({ ok: true, text: 'Tüm veriler silindi.' }) }}>
               Tüm verileri sil
             </ConfirmButton>
           </div>
