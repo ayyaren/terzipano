@@ -70,7 +70,7 @@ export function demoData() {
     o(2, [1], { status: 'teslim', deposit: 250, orderDate: addDays(t, -70), dueDate: addDays(t, -66), deliveredAt: addDays(t, -66) }),
     o(1, [3, 0], { status: 'teslim', deposit: 500, orderDate: addDays(t, -100), dueDate: addDays(t, -96), deliveredAt: addDays(t, -96) }),
     o(0, [5], { status: 'teslim', deposit: 1200, orderDate: addDays(t, -130), dueDate: addDays(t, -122), deliveredAt: addDays(t, -122) }),
-    o(4, [6], { status: 'teslim', totalPrice: 960, deposit: 960, description: 'Yatak odası perdesi 8 m', orderDate: addDays(t, -14), dueDate: addDays(t, -8), deliveredAt: addDays(t, -8) }),
+    o(4, [6], { status: 'teslim', totalPrice: 960, deposit: 960, description: 'Yatak odası perdesi 8 m', orderDate: addDays(t, -6), dueDate: addDays(t, -2), deliveredAt: addDays(t, -1) }),
   ]
   return { customers: c, services: s, orders }
 }
